@@ -866,5 +866,21 @@
   {
     "url": "https://www.crazygames.com/game/basket-random",
     "mood": "arcade"
+  },
+  {
+    "url": "https://synfield.space/explore/",
+    "mood": "art"
+  },
+  {
+    "url": "https://solverbox.net/sudoku-solver/",
+    "mood": "quiz"
+  },
+  {
+    "url": "https://schizle.org/",
+    "mood": "weird"
+  },
+  {
+    "url": "https://memes.paulhaedo.com/",
+    "mood": "weird"
   }
 ]
