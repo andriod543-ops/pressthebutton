@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="Press a button, land on one of 222 hand-checked sites — games, quizzes, dilemmas, art tools, and weird corners of the internet. No accounts, no algorithm." />
-  <title>Press the Button</title>
+  <title>Bored Button: Press for a Random Fun Website (222 Sites)</title>
   <link rel="canonical" href="https://www.pressboredbutton.com/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔴</text></svg>" />
   <meta name="theme-color" content="#FF6B6B" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Press the Button" />
-  <meta property="og:title" content="Press the Button" />
+  <meta property="og:title" content="Bored Button: Press for a Random Fun Website (222 Sites)" />
   <meta property="og:description" content="Press a button, land on one of 222 hand-checked sites — games, quizzes, dilemmas, art tools, and weird corners of the internet. No accounts, no algorithm." />
   <meta property="og:url" content="https://www.pressboredbutton.com/" />
   <meta property="og:image" content="https://www.pressboredbutton.com/images/og-image.png" />
@@ -18,7 +18,7 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Press the Button — a red PRESS button on a dark gradient background" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Press the Button" />
+  <meta name="twitter:title" content="Bored Button: Press for a Random Fun Website (222 Sites)" />
   <meta name="twitter:description" content="Press a button, land on one of 222 hand-checked sites — no accounts, no algorithm." />
   <meta name="twitter:image" content="https://www.pressboredbutton.com/images/og-image.png" />
 
@@ -488,6 +488,19 @@
     </section>
 
     <footer class="site-footer">
+      <nav class="footer-nav" aria-label="Browse by mood">
+        <a href="browser-games-when-bored.html" class="footer-link">🎮 Browser Games</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="online-quizzes-when-bored.html" class="footer-link">🧠 Online Quizzes</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="would-you-rather-dilemmas.html" class="footer-link">⚖️ Would You Rather</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="online-drawing-toys.html" class="footer-link">🎨 Drawing &amp; Art Toys</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="reaction-time-tests.html" class="footer-link">⚡ Reaction Time Tests</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="weird-websites.html" class="footer-link">👻 Weird Websites</a>
+      </nav>
       <nav class="footer-nav" aria-label="Footer navigation">
         <a href="about.html" class="footer-link">About</a>
         <span class="footer-sep" aria-hidden="true">·</span>
@@ -756,6 +769,9 @@
         allLinks = list.length ? list : FALLBACK.map(function (u) { return { url: u, mood: null }; });
         rebuildPool();
         bigBtn.disabled = false;
+        var qMood = (location.search.match(/[?&]mood=([a-z]+)/) || [])[1];
+        var qChip = moodChips.filter(function (c) { return c.getAttribute('data-mood') === qMood; })[0];
+        if (qChip && activeMood !== qMood) qChip.click();
       }
       var linksTimeout = setTimeout(function () {
         console.warn('Press the Button: links.json is taking too long — using fallback list.');
