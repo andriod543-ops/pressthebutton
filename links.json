@@ -886,5 +886,13 @@
   {
     "url": "https://mbggn.com/",
     "mood": "arcade"
+  },
+  {
+    "url": "https://ez.lol/react",
+    "mood": "reflex"
+  },
+  {
+    "url": "https://reactiontimetest.website/",
+    "mood": "reflex"
   }
 ]
