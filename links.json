@@ -906,5 +906,45 @@
   {
     "url": "https://whohidit.com/",
     "mood": "weird"
+  },
+  {
+    "url": "https://pufferparty.io/",
+    "mood": "arcade"
+  },
+  {
+    "url": "https://puzzleblocktorture.com/",
+    "mood": "arcade"
+  },
+  {
+    "url": "https://stradasera.com/",
+    "mood": "arcade"
+  },
+  {
+    "url": "https://drincmusic.pages.dev/",
+    "mood": "arcade"
+  },
+  {
+    "url": "https://quizbadger.com/topics/unlimited-elimination",
+    "mood": "quiz"
+  },
+  {
+    "url": "https://farflung.me/",
+    "mood": "quiz"
+  },
+  {
+    "url": "https://gamepebbles.com/",
+    "mood": "quiz"
+  },
+  {
+    "url": "https://swingo.day/",
+    "mood": "quiz"
+  },
+  {
+    "url": "https://soulcityquiz.online/quiz",
+    "mood": "quiz"
+  },
+  {
+    "url": "https://www.playdrop.ai/@ministudio/grand-finale",
+    "mood": "reflex"
   }
 ]
